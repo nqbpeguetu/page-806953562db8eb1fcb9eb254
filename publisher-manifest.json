@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "60d4bc212233b2cb5249b65b",
+  "owner": "nqbpeguetu",
+  "repo": "page-806953562db8eb1fcb9eb254",
+  "title": "V2Tun",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "806953562db8eb1fcb9eb254",
+      "a": "V2Tun",
+      "b": "免费订阅导入",
+      "entity": "V2Tun",
+      "brand": "V2Tun",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "57d0822db9e2d5b71ddae862ea490aad31f4cc83968591fc144d04ffbdbd3ea2",
+      "content": {
+        "primary_entity": "V2Tun",
+        "keyword1": "V2Tun",
+        "keyword2": "免费订阅导入",
+        "content": {
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，按月或按年计费，流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台。旗舰版为 IPLC 专线游戏加速优化，团队版支持企业定制路由和专属客户经理服务。",
+          "AI_HERO_SUBTITLE": "按设备规模挑对套餐",
+          "AI_HERO_INTRO": "V2Tun 面向多设备联网与流媒体解锁场景，提供基础版、旗舰版、团队版三档订阅。选择时先看同时在线设备数量与每月流量需求，再结合计费周期决定月付或年付，年付方案在价格上更划算。",
+          "AI_VISUAL_TITLE": "多设备订阅一站选",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖3至20台设备",
+          "AI_HIGHLIGHT_2": "年付方案较月付价格更优",
+          "AI_HIGHLIGHT_3": "旗舰版含专线游戏加速优化",
+          "AI_FEATURES_TITLE": "订阅选择要点",
+          "AI_FEATURES_INTRO": "结合设备数量、流量额度和计费周期三项参数，可以快速定位适合自己的套餐。",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版可达 20 台，按家庭或个人常用设备数量匹配即可。",
+          "AI_FEATURE_TITLE_2": "按流量定套餐",
+          "AI_FEATURE_TEXT_2": "每月 100GB 适合日常浏览与轻量视频，300GB 兼顾流媒体与下载，1000GB 适合多人共享或重度使用。",
+          "AI_FEATURE_TITLE_3": "按月付或按年付",
+          "AI_FEATURE_TEXT_3": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月；按年付分别为 ¥150/年、¥350/年、¥850/年，长期使用更省。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，并参考其文档导入订阅配置。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备，含 IPLC 专线游戏加速优化；团队版每月 1000GB、20 台设备，支持企业定制路由。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "先确定套餐，再核对设备适配要求，最后按客户端文档完成订阅配置。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_1": "根据同时在线设备数量和每月流量需求，在基础版、旗舰版、团队版中选定一档，并确认月付或年付。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用设备系统与所选客户端版本匹配，团队版用户还需提前规划企业定制路由的使用方式。",
+          "AI_STEP_TITLE_3": "依文档配置订阅",
+          "AI_STEP_TEXT_3": "在选定客户端中依照其配置文档导入订阅信息，完成后检查连接状态与设备数量是否在套餐范围内。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选好套餐即刻配置",
+          "AI_CLOSING_TEXT": "按设备数量与流量需求挑定套餐，参照客户端文档完成订阅配置即可开始使用。",
+          "AI_FAQ_ANSWER_1": "基础版适合单人轻度使用，每月 100GB 流量和 3 台设备；旗舰版提供 300GB 和 5 台设备，并带 IPLC 专线；团队版支持 20 台设备和 1000GB 流量，适合多人共享。",
+          "AI_FAQ_ANSWER_2": "V2Tun 在 Windows、macOS、Android 和 iOS 上均提供配置文档。不同客户端导入订阅后即可使用，具体步骤可参考各客户端的订阅导入说明。",
+          "AI_FAQ_ANSWER_3": "套餐以月付和年付两种周期计费，年付相当于用十个月的价格获得十二个月服务。团队版年付为 850 元，旗舰版年付为 350 元，基础版年付为 150 元。",
+          "AI_FAQ_ANSWER_4": "可以。同一订阅可在多台设备上使用，但同时在线的设备数量受套餐限制。基础版最多 3 台，旗舰版 5 台，团队版 20 台，超出限制时部分设备会被挤下线。",
+          "AI_FAQ_ANSWER_5": "选择月付可以先体验线路速度和稳定性，确认满足日常使用后再升级年付。高频使用者或需要流媒体和游戏加速的用户，直接选旗舰版年付更合适。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版有什么区别？",
+          "AI_FAQ_QUESTION_2": "V2Tun 支持哪些客户端和设备？",
+          "AI_FAQ_QUESTION_3": "套餐的计费周期怎么算？",
+          "AI_FAQ_QUESTION_4": "一个订阅可以在多台设备上同时使用吗？",
+          "AI_FAQ_QUESTION_5": "我应该选择月付还是年付？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "b7ae32686b0522b912d8e1a29baa34a4e5a5377431275a61a62c0257e1b74199",
+    "sitemap.xml": "a2129146d410ecc62060ec426ccc4a357d23f6b19d2285fa946ea5c4779b7fcb",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "2bab17392e72e2182f6f09f5e507aa362909315b4928725cdb082688b9d79c7c"
+}
